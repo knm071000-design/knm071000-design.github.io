@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>國廣愛翔のホームページ</title>
+
+    <style>
+      html {
+    scroll-behavior: smooth;
+}
+
+h3 {
+    scroll-margin-top: 100px;
+}
+      
+        body {
+            background-color: #e3f2fd;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .profile {
+            background-color: white;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        h3 {
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 3px solid #2196f3;
+}
+
+        p {
+            font-size: 18px;
+        }
+
+        img {
+            width: 300px;
+            margin: 20px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .hobby-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .hobby-list li {
+            background-color: #f5f5f5;
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+        .goal {
+            background-color: #fff8e1;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        button {
+            font-size: 18px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            background-color: #2196f3;
+            color: white;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+        form {
+    margin-top: 20px;
+}
+
+input,
+textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 10px;
+}
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+}
+
+    body {
+        padding: 15px;
+    }
+
+    .profile {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    img {
+        width: 200px;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+    }
+}
+nav {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    color: #2196f3;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.message {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2196f3;
+    margin: 20px 0 30px;
+}
+img {
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #2196f3;
+}
+
+    </style>
+</head>
+
+<body>
+<nav>
+    <a href="#profile">プロフィール</a>
+    <a href="#hobby">趣味</a>
+    <a href="#goal">目標</a>
+    <a href="#contact">お問い合わせ</a>
+</nav>
+    <h1>🌟 國廣愛翔のホームページ 🌟</h1>
+<p class="message">
+    自分の人生を、自分で選べるようになる。
+</p>
+   <div class="profile" id="profile">
+
+        <h2>こんにちは！</h2>
+
+        <p>ホームページへようこそ！</p>
+
+        <img src="03-4.jpg">
+
+        <hr>
+
+        <h3>自己紹介</h3>
+
+        <p>🌟 國廣愛翔</p>
+        <p>💻 Web制作を勉強中</p>
+        <p>💪 筋トレが好き</p>
+        <p>⚽ スポーツが好き</p>
+        <p>💰 お金の勉強中</p>
+
+        <hr>
+
+        <h3 id="hobby">趣味</h3>
+
+        <ul class="hobby-list">
+            <li>💪 筋トレ</li>
+            <li>⚽ スポーツ</li>
+            <li>💰 お金の勉強</li>
+            <li>💻 Web制作</li>
+        </ul>
+
+        <hr>
+
+        <h3 id="goal">目標</h3>
+
+        <div class="goal">
+            <p>家族や大切な人を支えられる人になる！</p>
+            <p>Web制作で収入を得られるようになる！</p>
+        </div>
+
+        <hr>
+
+       <h3 id="contact">お問い合わせ</h3>
+
+<form onsubmit="sendMessage(event)">
+    <p>
+        <input type="text" id="name" placeholder="お名前" required>
+    </p>
+
+    <p>
+        <input type="email" id="email" placeholder="メールアドレス" required>
+    </p>
+
+    <p>
+        <textarea id="message" placeholder="メッセージ" rows="5" required></textarea>
+    </p>
+
+    <button type="submit">送信する</button>
+</form>
+
+<script>
+   function sendMessage(event) {
+    event.preventDefault();
+    alert("お問い合わせありがとうございます！");
+    event.target.reset();
+}
+</script>
+    </div>
+
+    <footer>
+        <p>© 2026 國廣愛翔</p>
+    </footer>
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑ トップへ戻る
+</button>
+
+</body>
+
+</html>
